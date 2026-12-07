@@ -7,7 +7,7 @@ WatchTrail is a browser extension that notices what you watch and read and recor
 > WatchTrail uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 - **Syncs automatically** when you've watched enough of the episode (you choose 50–100%), with one-click undo
-- **Streaming platforms built in** (Netflix, Crunchyroll, Prime Video, Disney+, Max, Apple TV+, Paramount+, Globoplay and HIDIVE), each one can be turned off
+- **Netflix and Prime Video built in**, ready to use with no setup
 - **Any other site:** paste an episode link and WatchTrail figures out the pattern; it even offers to add a site with a video player it doesn't know yet
 - **Right title, every service:** every title is identified through TMDB and MyAnimeList, so the right work reaches every connected service; if a match is doubtful, you pick the right one
 - **Discover what to watch next:** pick a topic (anime, manga, TV, movies) and swipe suggestion cards — seen, not seen, want to watch or dropped. Tap a card for photos, trailer, synopsis, sequels and related works, and review your picks (fixing any mistake) before they are sent to your lists
@@ -43,7 +43,7 @@ O WatchTrail é uma extensão de navegador que percebe o que você assiste e lê
 > O WatchTrail usa o Trakt, mas não é endossado nem certificado pelo Trakt. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.
 
 - **Sincroniza sozinho** quando você assistiu o suficiente do episódio (você escolhe de 50 a 100%), com desfazer em um clique
-- **Plataformas de streaming já prontas** (Netflix, Crunchyroll, Prime Video, Disney+, Max, Apple TV+, Paramount+, Globoplay e HIDIVE), cada uma pode ser desligada
+- **Netflix e Prime Video já prontos**, para usar sem configurar nada
 - **Qualquer outro site:** cole o link de um episódio e o WatchTrail descobre o padrão; ele até se oferece para adicionar um site com player de vídeo que ainda não conhece
 - **Obra certa, em todos os serviços:** cada obra é identificada pelo TMDB e pelo MyAnimeList, então a obra certa chega a todos os serviços conectados; se a correspondência for duvidosa, você escolhe a certa
 - **Descubra o que ver a seguir:** escolha um tema (anime, mangá, série, filme) e arraste os cards de sugestão — já vi, não vi, quero ver ou abandonei. Toque no card para ver fotos, trailer, sinopse, sequência e relacionados, e revise suas escolhas (corrigindo qualquer engano) antes de elas irem às suas listas
